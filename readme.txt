@@ -4,13 +4,15 @@ Donate link: https://sproutapps.co/
 Tags: invoice, invoicing, billing, estimates, wp forms, billings, paypal, online payment
 Requires at least: 4.8
 Tested up to: 7.1
-Stable tag: 2.0
+Stable tag: 2.0.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
-Dynamic invoicing (and estimates/quotes) from WP Form submissions.
+No longer receiving updates, security patches, or new development. Support for active customers remains through Friday, February 12, 2027.
 
 == Description ==
+The WPForms + Sprout Invoices add-on will no longer receive updates, security patches, or new development. This notice applies to the Sprout Invoices add-on only. Existing submissions may continue to function, but compatibility with newer versions of WordPress may degrade over time. Support for active customers remains available through Friday, February 12, 2027. On that date, this add-on and related services will be shut down, and product support will end.
+
 
 = Speed up the process of getting paid! =
 
@@ -46,7 +48,15 @@ Trust the <a href="https://wordpress.org/support/plugin/sprout-invoices/reviews/
 
 1. Settings overview
 
+== Upgrade Notice ==
+
+= 2.0.1 =
+This is the final release. This notice applies to the Sprout Invoices add-on only. It will no longer receive updates, security patches, or new development. Support for active customers remains available through Friday, February 12, 2027. On that date, product support will end.
+
 == Changelog ==
+
+= 2.0.1 =
+* Notice: Added a dismissible admin notice that development and support for this product are ending.
 
 = 2.0 =
 * **Update:** Added settings link on plugin page.

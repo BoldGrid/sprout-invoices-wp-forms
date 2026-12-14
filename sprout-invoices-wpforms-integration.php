@@ -1,11 +1,17 @@
 <?php if ( ! defined( 'ABSPATH' ) ) { exit; }
 
+
+if ( ! defined( 'SI_WPFORMS_EOL_NOTICE' ) ) {
+	define( 'SI_WPFORMS_EOL_NOTICE', true );
+	require_once dirname( __FILE__ ) . '/inc/class-wpforms-eol-notice.php';
+}
+
 /*
  * Plugin Name: Sprout Invoices + WPForms
  * Plugin URI: https://sproutapps.co/sprout-invoices/integrations/
  * Description: Allows for a form submitted by WP Forms to create all necessary records to send your client an invoice or estimate.
  * Author: Sprout Apps
- * Version: 2.0
+ * Version: 2.0.1
  * Author URI: https://sproutapps.co
  * Text Domain: sprout-invoices
  * Domain Path: languages
